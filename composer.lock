@@ -404,16 +404,16 @@
         },
         {
             "name": "api-platform/metadata",
-            "version": "v5.0.9",
+            "version": "v5.0.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/api-platform/metadata.git",
-                "reference": "8f019426a57392eb413c563af4eca614b68edeb7"
+                "reference": "7fbd1bbf64f5282d4d3ff8d7fa2aace69e7e44d0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/api-platform/metadata/zipball/8f019426a57392eb413c563af4eca614b68edeb7",
-                "reference": "8f019426a57392eb413c563af4eca614b68edeb7",
+                "url": "https://api.github.com/repos/api-platform/metadata/zipball/7fbd1bbf64f5282d4d3ff8d7fa2aace69e7e44d0",
+                "reference": "7fbd1bbf64f5282d4d3ff8d7fa2aace69e7e44d0",
                 "shasum": ""
             },
             "require": {
@@ -496,23 +496,23 @@
                 "swagger"
             ],
             "support": {
-                "source": "https://github.com/api-platform/metadata/tree/v5.0.9"
+                "source": "https://github.com/api-platform/metadata/tree/v5.0.11"
             },
-            "time": "2026-11-16T09:48:48+00:00",
-            "published-time": "2026-11-20T12:24:09+00:00"
+            "time": "2026-12-01T16:25:34+00:00",
+            "published-time": "2026-12-04T18:30:18+00:00"
         },
         {
             "name": "api-platform/openapi",
-            "version": "v5.0.9",
+            "version": "v5.0.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/api-platform/openapi.git",
-                "reference": "c79afbe50e6c61297badcfdc3fcb58c746cadb26"
+                "reference": "864b05979319adce42597331e74a9360744b0b0e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/api-platform/openapi/zipball/c79afbe50e6c61297badcfdc3fcb58c746cadb26",
-                "reference": "c79afbe50e6c61297badcfdc3fcb58c746cadb26",
+                "url": "https://api.github.com/repos/api-platform/openapi/zipball/864b05979319adce42597331e74a9360744b0b0e",
+                "reference": "864b05979319adce42597331e74a9360744b0b0e",
                 "shasum": ""
             },
             "require": {
@@ -588,10 +588,10 @@
                 "swagger"
             ],
             "support": {
-                "source": "https://github.com/api-platform/openapi/tree/v5.0.9"
+                "source": "https://github.com/api-platform/openapi/tree/v5.0.11"
             },
-            "time": "2026-11-06T08:24:38+00:00",
-            "published-time": "2026-11-20T12:24:40+00:00"
+            "time": "2026-12-01T15:43:53+00:00",
+            "published-time": "2026-12-04T18:30:48+00:00"
         },
         {
             "name": "api-platform/serializer",
